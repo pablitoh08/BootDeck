@@ -1,0 +1,18 @@
+[package]
+name = "bootdeck"
+version = "0.1.0"
+edition = "2024"
+description = "A simple manager for Windows startup programs and scripts"
+license = "MIT"
+readme = "README.md"
+keywords = ["startup", "windows", "autostart", "egui"]
+categories = ["gui", "os::windows-apis"]
+
+[dependencies]
+eframe = "0.38"
+rfd = "0.18"
+winreg = "0.56"
+
+[profile.release]
+strip = true
+lto = true
