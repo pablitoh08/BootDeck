@@ -18,6 +18,10 @@
 - A recent stable [Rust](https://rustup.rs) toolchain to build.
 - Python or Java installed for `py`, `pyw` and `jar` files respectively.
 
+## Download
+
+Get the latest `.zip` from the [Releases](https://github.com/pablitoh08/BootDeck/releases) page, extract it and run `bootdeck.exe`.
+
 ## Build and run
 
 ```sh
@@ -53,6 +57,10 @@ cargo fmt
 | `src/widgets.rs` | Style and visual components |
 
 Contributions are welcome: open an issue or a pull request.
+
+## Releasing
+
+Bump `version` in `Cargo.toml`, run `cargo check` to update `Cargo.lock`, and push both to `main`. GitHub Actions tests, builds and publishes the release. Pushes that keep the version only run the checks.
 
 ## License
 
